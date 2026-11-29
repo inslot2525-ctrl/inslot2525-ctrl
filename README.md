@@ -158,12 +158,12 @@ Multi-agent monitoring for IT and cloud workflows. Agents read the workflow logs
 <!--RECENT:START-->
 | project | what it is | stack | last push |
 |---|---|---|---|
-| [**heard**](https://github.com/inslot2525-ctrl/heard) |  | `TypeScript` | 9d ago |
-| [**MLOPS_CP**](https://github.com/inslot2525-ctrl/MLOPS_CP) |  | `Python` | 12d ago |
-| [**Tokeniser**](https://github.com/inslot2525-ctrl/Tokeniser) | TokenWise: agentic prompt optimizer that cuts 40-60% tokens | `Python` | 23d ago |
-| [**wild-kyuloo**](https://github.com/inslot2525-ctrl/wild-kyuloo) |  | `TypeScript` | 29d ago |
+| [**aa-canary**](https://github.com/inslot2525-ctrl/aa-canary) | A permanent A/A canary for self-hosted Flagsmith. Counts what was sent against what Flagsmith counted, and blocks shipping a winner your pipeline made up. | `Python` | 8h ago |
+| [**heard**](https://github.com/inslot2525-ctrl/heard) |  | `TypeScript` | 10d ago |
+| [**MLOPS_CP**](https://github.com/inslot2525-ctrl/MLOPS_CP) |  | `Python` | 13d ago |
+| [**Tokeniser**](https://github.com/inslot2525-ctrl/Tokeniser) | TokenWise: agentic prompt optimizer that cuts 40-60% tokens | `Python` | 24d ago |
+| [**wild-kyuloo**](https://github.com/inslot2525-ctrl/wild-kyuloo) |  | `TypeScript` | 1mo ago |
 | [**AFTERLIFE**](https://github.com/inslot2525-ctrl/AFTERLIFE) |  | `Python` | 1mo ago |
-| [**Threshold**](https://github.com/inslot2525-ctrl/Threshold) |  | `TypeScript` | 1mo ago |
 <!--RECENT:END-->
 
 ---
