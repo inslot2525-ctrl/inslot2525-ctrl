@@ -158,7 +158,7 @@ Multi-agent monitoring for IT and cloud workflows. Agents read the workflow logs
 <!--RECENT:START-->
 | project | what it is | stack | last push |
 |---|---|---|---|
-| [**aa-canary**](https://github.com/inslot2525-ctrl/aa-canary) | A permanent A/A canary for self-hosted Flagsmith. Counts what was sent against what Flagsmith counted, and blocks shipping a winner your pipeline made up. | `Python` | 8h ago |
+| [**aa-canary**](https://github.com/inslot2525-ctrl/aa-canary) | A permanent A/A canary for self-hosted Flagsmith. Counts what was sent against what Flagsmith counted, and blocks shipping a winner your pipeline made up. | `Python` | 17h ago |
 | [**heard**](https://github.com/inslot2525-ctrl/heard) |  | `TypeScript` | 10d ago |
 | [**MLOPS_CP**](https://github.com/inslot2525-ctrl/MLOPS_CP) |  | `Python` | 13d ago |
 | [**Tokeniser**](https://github.com/inslot2525-ctrl/Tokeniser) | TokenWise: agentic prompt optimizer that cuts 40-60% tokens | `Python` | 24d ago |
