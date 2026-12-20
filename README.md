@@ -160,7 +160,7 @@ Multi-agent monitoring for IT and cloud workflows. Agents read the workflow logs
 |---|---|---|---|
 | [**LLM--HARNESS**](https://github.com/inslot2525-ctrl/LLM--HARNESS) | LLM red-team harness: attack variants, scoring, hardening | `TypeScript` | 8d ago |
 | [**aa-canary**](https://github.com/inslot2525-ctrl/aa-canary) | A permanent A/A canary for self-hosted Flagsmith. Counts what was sent against what Flagsmith counted, and blocks shipping a winner your pipeline made up. | `Python` | 20d ago |
-| [**heard**](https://github.com/inslot2525-ctrl/heard) |  | `TypeScript` | 29d ago |
+| [**heard**](https://github.com/inslot2525-ctrl/heard) |  | `TypeScript` | 1mo ago |
 | [**MLOPS_CP**](https://github.com/inslot2525-ctrl/MLOPS_CP) |  | `Python` | 1mo ago |
 | [**Tokeniser**](https://github.com/inslot2525-ctrl/Tokeniser) | TokenWise: agentic prompt optimizer that cuts 40-60% tokens | `Python` | 1mo ago |
 | [**wild-kyuloo**](https://github.com/inslot2525-ctrl/wild-kyuloo) |  | `TypeScript` | 1mo ago |
