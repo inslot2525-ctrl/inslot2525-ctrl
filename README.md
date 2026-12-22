@@ -158,11 +158,11 @@ Multi-agent monitoring for IT and cloud workflows. Agents read the workflow logs
 <!--RECENT:START-->
 | project | what it is | stack | last push |
 |---|---|---|---|
-| [**FRECTION**](https://github.com/inslot2525-ctrl/FRECTION) | Fraud-ring detection on transaction graphs, with an explanation for every verdict | `Python` | 1d ago |
-| [**Tokeniser**](https://github.com/inslot2525-ctrl/Tokeniser) | TokenWise: agentic prompt optimizer that cuts 40-60% tokens | `Python` | 1d ago |
-| [**Deepentra_VSS**](https://github.com/inslot2525-ctrl/Deepentra_VSS) |  | `Python` | 1d ago |
-| [**LLM--HARNESS**](https://github.com/inslot2525-ctrl/LLM--HARNESS) | LLM red-team harness: attack variants, scoring, hardening | `TypeScript` | 10d ago |
-| [**aa-canary**](https://github.com/inslot2525-ctrl/aa-canary) | A permanent A/A canary for self-hosted Flagsmith. Counts what was sent against what Flagsmith counted, and blocks shipping a winner your pipeline made up. | `Python` | 22d ago |
+| [**FRECTION**](https://github.com/inslot2525-ctrl/FRECTION) | Fraud-ring detection on transaction graphs, with an explanation for every verdict | `Python` | 2d ago |
+| [**Tokeniser**](https://github.com/inslot2525-ctrl/Tokeniser) | TokenWise: agentic prompt optimizer that cuts 40-60% tokens | `Python` | 2d ago |
+| [**Deepentra_VSS**](https://github.com/inslot2525-ctrl/Deepentra_VSS) |  | `Python` | 2d ago |
+| [**LLM--HARNESS**](https://github.com/inslot2525-ctrl/LLM--HARNESS) | LLM red-team harness: attack variants, scoring, hardening | `TypeScript` | 11d ago |
+| [**aa-canary**](https://github.com/inslot2525-ctrl/aa-canary) | A permanent A/A canary for self-hosted Flagsmith. Counts what was sent against what Flagsmith counted, and blocks shipping a winner your pipeline made up. | `Python` | 23d ago |
 | [**heard**](https://github.com/inslot2525-ctrl/heard) |  | `TypeScript` | 1mo ago |
 <!--RECENT:END-->
 
