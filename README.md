@@ -161,7 +161,7 @@ Multi-agent monitoring for IT and cloud workflows. Agents read the workflow logs
 | [**FRECTION**](https://github.com/inslot2525-ctrl/FRECTION) | Fraud-ring detection on transaction graphs, with an explanation for every verdict | `Python` | 8d ago |
 | [**Tokeniser**](https://github.com/inslot2525-ctrl/Tokeniser) | TokenWise: agentic prompt optimizer that cuts 40-60% tokens | `Python` | 8d ago |
 | [**Deepentra_VSS**](https://github.com/inslot2525-ctrl/Deepentra_VSS) |  | `Python` | 8d ago |
-| [**LLM--HARNESS**](https://github.com/inslot2525-ctrl/LLM--HARNESS) | LLM red-team harness: attack variants, scoring, hardening | `TypeScript` | 17d ago |
+| [**LLM--HARNESS**](https://github.com/inslot2525-ctrl/LLM--HARNESS) | LLM red-team harness: attack variants, scoring, hardening | `TypeScript` | 18d ago |
 | [**aa-canary**](https://github.com/inslot2525-ctrl/aa-canary) | A permanent A/A canary for self-hosted Flagsmith. Counts what was sent against what Flagsmith counted, and blocks shipping a winner your pipeline made up. | `Python` | 29d ago |
 | [**heard**](https://github.com/inslot2525-ctrl/heard) |  | `TypeScript` | 1mo ago |
 <!--RECENT:END-->
